@@ -214,16 +214,6 @@ uv run ytrag stats
 uv run ytrag clean-audio
 ```
 
----
-
-## Sharing this with students
-
-Students should **never transcribe**. That step needs a decent GPU and ~8.5 hours; on a
-typical laptop CPU it would be days. But its output is just text — about **1.4 KB per minute
-of video**, so this entire 68.7-hour playlist ships as ~6 MB of JSON (1.5 MB zipped).
-
-So the expensive artifact gets committed to the repo, and everyone else skips straight past
-the expensive half.
 
 ```bash
 uv run ytrag export-transcripts     # copy ~/.ytrag/transcripts -> ./transcripts
